@@ -61,12 +61,3 @@ An end-to-end machine learning pipeline that forecasts the number of prompts in 
 
 - Interested in Sports Analytics
 - Chivahermano
-
----
-
-## 📫 Connect with Me
-
-- [LinkedIn](https://www.linkedin.com/in/vidalmendozatinoco/)
-- [GitHub](https://github.com/VidalTinoco)
-- [Personal Website](https://vidaltinoco.github.io/)
-- [X (Twitter)](https://x.com/VidalMTin)
