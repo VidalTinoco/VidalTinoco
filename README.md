@@ -7,17 +7,13 @@
 
 ## 👋 About Me
 
-Paraphrasing Jorge Luis Borges, I am convinced that as individuals we do not exist in isolation; we are all the people we have met and the places we have visited.
-
-I initially explored this relationship through literature and philosophy, disciplines that led me to discover political science and its ability to model and understand our social relationships. Along the way, political economy classes opened my eyes to the possibility of using data and personal narratives to create models that explain causal relationships and allow us to understand and tell complex stories.
-
-For me, data is much more than numbers; it represents stories, contexts, and problems that we can analyze to find solutions. This deeply human approach is what led me to become passionate about data science, a discipline that has allowed me to address problems of infinite variety and complexity, always with the awareness that each point in a graph or row of data is a story waiting to be told.
+Data Scientist with over three years of experience designing and deploying predictive models, NLP systems, and interactive dashboards. Skilled in R, Python, and SQL, with expertise in econometric analysis, causal inference, and deep learning. My path from political science to data science reflects a human-centered perspective: I see data not just as numbers, but as stories and contexts that drive solutions. Experienced in leading cross-functional projects that generate actionable insights and measurable impact, from public finance to legal technology and applied research.
 
 ---
 
 ## 🛠 Top Skills
 
-- **Programming:** Python, R  
+- **Programming:** Python, R, SQL
 - **Machine Learning & Deep Learning**
 - **Statistical Analysis**
 - **Data Visualization**
@@ -28,7 +24,7 @@ For me, data is much more than numbers; it represents stories, contexts, and pro
 
 ## 🚀 Featured Projects
 
-### [elmiguelon](https://github.com/VidalTinoco/elmiguelon) (R Package)
+### [elmiguelon](https://github.com/elmiguelonR/elmiguelon) (R Package)
 An R package to track the latest news trends by gathering trending headlines and articles from multiple sources.  
 Features:  
 - Built-in sentiment analysis  
@@ -39,7 +35,7 @@ Features:
 
 ---
 
-### Research: The Avocado Boom & Wage Inequality in Michoacán
+### [Research: The Avocado Boom & Wage Inequality in Michoacán](https://github.com/VidalTinoco/GreenGold_Research)
 
 **Research Question:**  
 Did Michoacán’s 2011 access to the U.S. avocado market—often dubbed the green-gold boom—lower or widen wage inequality in producing municipalities?
@@ -51,7 +47,7 @@ Did Michoacán’s 2011 access to the U.S. avocado market—often dubbed the gre
 
 ---
 
-### ML Pipeline: Forecasting ChatGPT Session Length
+### [ML Pipeline: Forecasting ChatGPT Session Length](https://github.com/VidalTinoco/d542_group6)
 
 An end-to-end machine learning pipeline that forecasts the number of prompts in a ChatGPT session using early conversational data.
 
